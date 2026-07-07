@@ -18,21 +18,21 @@ This project is structured to demonstrate the benefits of a **Microservices arch
 
 ```
                         ┌─────────────────────┐
-                        │   Client / Postman    │
-                        └──────────┬───────────┘
+                        │   Client / Postman  │
+                        └──────────┬──────────┘
                                    │ HTTP
                                    ▼
                         ┌─────────────────────┐
-                        │   backend-service      │
-                        │   (API Gateway)          │
-                        │   Port: 3000             │
-                        └──────────┬───────────┘
+                        │   backend-service   │
+                        │   (API Gateway)     │
+                        │   Port: 3000        │
+                        └──────────┬──────────┘
                                    │ TCP
                      ┌─────────────┴─────────────┐
                      ▼                           ▼
           ┌─────────────────────┐     ┌─────────────────────┐
-          │   user-service         │     │   product-service      │
-          │   Port: 3002            │     │   Port: 3001            │
+          │   user-service      │     │   product-service   │
+          │   Port: 3002        │     │   Port: 3001        │
           └─────────────────────┘     └─────────────────────┘
 ```
 
